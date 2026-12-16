@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=RODIN OSS Kernel
+kernel.string=Celestial OSS Kernel
 do.devicecheck=0
 do.modules=0
 do.systemless=0
@@ -56,7 +56,7 @@ no_magisk_check=1
 
 kernel_version=$(cat /proc/version | awk -F '-' '{print $1}' | awk '{print $3}')
 
-ui_print "Flashing RODIN OSS Kernel..."
+ui_print "Flashing Celestial OSS Kernel..."
 ui_print "Active slot: $slot"
 
 # boot install
